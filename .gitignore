@@ -1,0 +1,26 @@
+# Quartus build directories
+db/
+incremental_db/
+output_files/
+simulation/
+cdb/
+greybox_tmp/
+
+# Quartus generated files
+*.sof
+*.pof
+*.jdi
+*.rpt
+*.summary
+*.log
+*.cmp
+
+# Backup & temp
+*.bak
+*.tmp
+*.swp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
